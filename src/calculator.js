@@ -21,6 +21,19 @@ export function power(a, b) {
   return a ** b
 }
 
+// Тимчасові функції без тестів, щоб перевірити поріг покриття
+export function square(a) {
+  return a * a
+}
+
+export function cube(a) {
+  return a * a * a
+}
+
+export function half(a) {
+  return a / 2
+}
+
 const operations = { add, subtract, multiply, divide, power }
 
 export function calculate(op, a, b) {
