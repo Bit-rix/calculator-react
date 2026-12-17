@@ -34,4 +34,12 @@ describe('calculator', () => {
   ])("calculate('%s', %d, %d) = %d", (op, a, b, expected) => {
     expect(calculate(op, a, b)).toBe(expected)
   })
+
+  
+})
+
+import { power } from './calculator.js'
+
+it('підносить до степеня', () => {
+  expect(power(2, 3)).toBe(8)
 })

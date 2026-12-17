@@ -12,6 +12,8 @@ async function fill(a, b, op = 'add') {
   await user.click(screen.getByRole('button', { name: 'Обчислити' }))
 }
 
+
+
 describe('<Calculator />', () => {
   it('показує форму з полями і кнопкою', () => {
     render(<Calculator />)
@@ -40,4 +42,11 @@ describe('<Calculator />', () => {
     await fill('7', '')
     expect(screen.getByRole('alert')).toHaveTextContent('Введіть обидва числа')
   })
+
+  
+})
+
+it('обчислює степінь', async () => {
+  await fill('2', '3', 'power')
+  expect(screen.getByRole('status')).toHaveTextContent('Результат: 8')
 })
